@@ -1,0 +1,3 @@
+﻿function Connect-CMSite {
+    param()
+}
